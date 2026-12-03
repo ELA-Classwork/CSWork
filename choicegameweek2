@@ -1,0 +1,48 @@
+# ChoiceGame
+
+print("You are in a forest. The path splits in two directions.")
+print("A. Dark Path")
+print("B. Rocky Path")
+
+choice1 = input("Do you want to go on the Dark Path or the Rocky Path? (Type A or B): ")
+
+if choice1.lower() == "a":
+    print("You couldn't see where you were going, and tripped. You lose health.")
+elif choice1.lower() == "b":
+    print("You went fishing. Gained a Fish.")
+else:
+    print("Invalid choice. Please try again.")
+
+
+
+
+
+print("You face another fork in the road.")
+print("A. Go on the Foggy Road.")
+print("B. Go on the Quiet Path.")
+
+choice2 = input("Do you want to go on the Foggy Road or the Quiet Path? (Type A or B): ")
+
+if choice2.lower() == "a":
+    print("You carefully walked through the path.")
+elif choice2.lower() == "b":
+    print("You see a fox near you.")
+else:
+    print("Invalid choice. Please try again.")
+
+
+
+
+
+print("You come across a waterfall. You decide to rest here. What do you do?")
+print("A. Sleep in the cave.")
+print("B. Set up a tent.")
+
+choice3 = input("Do you want to go left or right? (Type A or B): ")
+
+if choice3.lower() == "a":
+    print("You set up the tent. It then started raining.")
+elif choice3.lower() == "b":
+    print("You set up in the cave. It then started raining.")
+else:
+    print("Invalid choice. Please try again.")
