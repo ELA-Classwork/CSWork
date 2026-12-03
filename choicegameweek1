@@ -1,0 +1,56 @@
+# ChoiceGame
+
+# Description
+# You are in the Middle of the Woods. 
+# You see a path that diverges towards two paths. 
+# One is rocky, the other is dark.
+# Which way do you go?
+
+# Choices: Rocky Path, or Dark Path
+
+# Outcome
+
+# Rocky: The Player ends up near a coastal path.
+# Dark: The Player Gets Lost and trips.
+
+# Consequence #1
+
+# Rocky: The Player gains a fish.
+# Dark: The Player loses health. 
+
+
+# Description
+# The Paths reunite, and you are faced with another fork.
+# You see two other paths. 
+# One Is Foggy, the other is quiet.
+# Which way do you go?
+
+# Choices: Silent, or Foggy.
+
+# Outcome 
+
+# Silent: The Player encounters a Fox. 
+# Foggy: The Player carefully moves through the path.
+
+# Consequences
+
+# Silent: The player loses health due to the fox. If you have the Fish, You Lose the fish to the fox instead.
+# Foggy: No effect.
+
+# Description:
+# You come across a Waterfall.
+# It's too dark out to keep exploring. You should rest here.
+# There's A tent over there. but You'd have to set it up. 
+# There's also a Cave. It Can Provide Quick Shelter.
+# What do You do?
+
+# Choices: Set Up the Tent, Rest near the cave.
+
+# Outcome
+# Tent: You built a shelter to keep you safe. It started raining afterwards.
+# Cave: You used the cave for shelter tonight. Bats Flew out, but avoided you. It started to rain later.
+
+# Consequences:
+
+# Tent: None
+# Cave: None
